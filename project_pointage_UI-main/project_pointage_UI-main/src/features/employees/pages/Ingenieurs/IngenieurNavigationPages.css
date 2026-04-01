@@ -1,0 +1,742 @@
+.ingenieur-simple-page {
+  display: flex;
+  gap: 1.5rem;
+  flex-direction: column;
+}
+
+.ingenieur-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.ingenieur-primary-btn,
+.ingenieur-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: none;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ingenieur-primary-btn {
+  background: linear-gradient(135deg, #4f46e5, #2563eb);
+  color: #fff;
+  box-shadow: 0 12px 24px rgba(79, 70, 229, 0.2);
+}
+
+.ingenieur-secondary-btn {
+  background: #fff;
+  color: #1e293b;
+  border: 1px solid #dbe3f0;
+}
+
+.ingenieur-primary-btn:hover,
+.ingenieur-secondary-btn:hover {
+  transform: translateY(-1px);
+}
+
+.ingenieur-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem;
+}
+
+.ingenieur-summary-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+  display: grid;
+  gap: 0.35rem;
+}
+
+.summary-label {
+  color: #64748b;
+  font-size: 0.92rem;
+}
+
+.ingenieur-summary-card strong {
+  color: #0f172a;
+  font-size: 1.5rem;
+}
+
+.ingenieur-toolbar-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.ingenieur-toolbar-card.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ingenieur-search-input {
+  width: min(100%, 420px);
+  padding: 0.8rem 0.95rem;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.ingenieur-search-input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.ingenieur-filter-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #334155;
+  font-weight: 600;
+}
+
+.ingenieur-filter-label select {
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  padding: 0.65rem 0.8rem;
+}
+
+.ingenieur-data-table-wrapper {
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.ingenieur-data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ingenieur-data-table thead {
+  background: #f8fafc;
+}
+
+.ingenieur-data-table th,
+.ingenieur-data-table td {
+  padding: 0.9rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.ingenieur-data-table tbody tr:hover {
+  background: #f8fbff;
+}
+
+.ingenieur-cell-title {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.ingenieur-cell-title span {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.hours-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3730a3;
+  font-weight: 700;
+}
+
+.ingenieur-status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.ingenieur-status-badge.present {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.ingenieur-status-badge.en-attente {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.ingenieur-status-badge.absent {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.ingenieur-empty-state {
+  background: #fff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  color: #475569;
+}
+
+.ingenieur-empty-state.error {
+  color: #b91c1c;
+  border-color: #fecaca;
+  background: #fef2f2;
+}
+
+.ingenieur-dashboard-panels {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.ingenieur-dashboard-panels.single-column {
+  grid-template-columns: 1fr;
+}
+
+.ingenieur-panel-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.ingenieur-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.ingenieur-panel-header h3 {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #0f172a;
+}
+
+.ingenieur-mini-badge {
+  padding: 0.3rem 0.65rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3730a3;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.ingenieur-affaire-stat-row {
+  display: grid;
+  gap: 0.55rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.ingenieur-affaire-stat-row:last-child {
+  border-bottom: none;
+}
+
+.ingenieur-affaire-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ingenieur-affaire-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.ingenieur-affaire-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.3rem;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.ingenieur-progress-track {
+  width: 100%;
+  height: 9px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.ingenieur-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(135deg, #4f46e5, #2563eb);
+}
+
+.ingenieur-insight-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.ingenieur-insight-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.8rem 0.9rem;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.ingenieur-insight-item span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #475569;
+}
+
+.ingenieur-note-box {
+  padding: 0.9rem 1rem;
+  border-radius: 14px;
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  color: #3730a3;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .ingenieur-toolbar-card.filters {
+    align-items: stretch;
+  }
+
+  .ingenieur-search-input {
+    width: 100%;
+  }
+
+  .ingenieur-dashboard-panels {
+    grid-template-columns: 1fr;
+  }
+
+  .ingenieur-affaire-top,
+  .ingenieur-affaire-toggle {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ingenieur-action-buttons {
+    width: 100%;
+  }
+
+  .ingenieur-primary-btn,
+  .ingenieur-secondary-btn {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+/* ======================================================
+   INGENIEUR DASHBOARD POLISH
+   Dedicated styles for IngenieurPage.jsx dashboard classes
+   ====================================================== */
+
+.ingenieur-stat-dashboard {
+  gap: 1.25rem;
+}
+
+.ingenieur-stat-dashboard .view-header {
+  background: linear-gradient(135deg, #ffffff 0%, #f8faff 100%);
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 1.25rem;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.06);
+}
+
+.header-info {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.header-info .subtitle {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.92rem;
+}
+
+.ingenieur-dashboard-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  border: 1px solid #c7d2fe;
+  color: #4338ca;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.summary-helper {
+  color: #475569;
+  font-size: 0.84rem;
+}
+
+.kpi-primary {
+  background: linear-gradient(135deg, #f5f8ff 0%, #eef2ff 100%);
+}
+
+.kpi-neutral {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.kpi-success {
+  background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
+}
+
+.kpi-warning {
+  background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+}
+
+.ingenieur-affaire-metrics {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  color: #475569;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ingenieur-status-panel {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+}
+
+.ingenieur-status-distribution {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.ingenieur-status-item {
+  padding: 0.8rem 0.9rem;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.ingenieur-status-item-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.ingenieur-status-item-head span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.ingenieur-status-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.ingenieur-status-fill {
+  height: 100%;
+  border-radius: inherit;
+  transition: width 0.35s ease;
+}
+
+.ingenieur-status-fill.present {
+  background: linear-gradient(90deg, #10b981, #34d399);
+}
+
+.ingenieur-status-fill.absent {
+  background: linear-gradient(90deg, #ef4444, #f87171);
+}
+
+.ingenieur-status-fill.en-attente {
+  background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+.ingenieur-status-percent {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #475569;
+}
+
+.ingenieur-status-item.present {
+  border-color: #bbf7d0;
+}
+
+.ingenieur-status-item.absent {
+  border-color: #fecaca;
+}
+
+.ingenieur-status-item.en-attente {
+  border-color: #fde68a;
+}
+
+.ingenieur-stat-dashboard .ingenieur-panel-card {
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.06);
+}
+
+.ingenieur-data-table td,
+.ingenieur-data-table th {
+  white-space: nowrap;
+}
+
+.ingenieur-data-table td:first-child {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+@media (max-width: 1100px) {
+  .ingenieur-stat-dashboard .view-header {
+    align-items: stretch;
+  }
+
+  .ingenieur-dashboard-tag {
+    order: 3;
+    width: fit-content;
+  }
+}
+
+@media (max-width: 768px) {
+  .ingenieur-stat-dashboard .view-header {
+    padding: 1rem;
+    border-radius: 16px;
+  }
+
+  .ingenieur-affaire-metrics {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .ingenieur-status-item {
+    padding: 0.75rem;
+  }
+}
+
+/* ======================================================
+   PREMIUM FORM STYLES (NOUVEAU POINTAGE)
+   ====================================================== */
+
+.ingenieur-premium-form {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 40px -10px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+
+.premium-form-section {
+  padding: 1.75rem 2rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.premium-form-section:last-child {
+  border-bottom: none;
+}
+
+.premium-form-section-header {
+  margin-bottom: 1.5rem;
+}
+
+.premium-form-section-header h4 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.premium-form-section-header h4 svg {
+  color: #4f46e5;
+}
+
+.premium-form-section-header p {
+  margin: 0.35rem 0 0 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.premium-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.premium-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.premium-label-text {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.premium-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.premium-icon {
+  position: absolute;
+  left: 1.1rem;
+  color: #94a3b8;
+  font-size: 1rem;
+  pointer-events: none;
+}
+
+.premium-input,
+.premium-select,
+.premium-textarea {
+  width: 100%;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 0.85rem 1rem 0.85rem 2.9rem;
+  color: #1e293b;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.premium-textarea {
+  padding-left: 1rem;
+  resize: vertical;
+}
+
+.premium-input:focus,
+.premium-select:focus,
+.premium-textarea:focus {
+  background: #ffffff;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+}
+
+.premium-input:disabled,
+.premium-select:disabled {
+  opacity: 0.6;
+  background: #e2e8f0;
+  cursor: not-allowed;
+}
+
+.premium-textarea-group {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.premium-checkbox-group {
+  margin-top: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  padding: 0.85rem 1.2rem;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.premium-checkbox-group:hover {
+  background: #ffe4e6;
+}
+
+.premium-checkbox {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: #e11d48;
+  cursor: pointer;
+}
+
+.premium-checkbox-text {
+  color: #be123c;
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.premium-form-actions {
+  background: #f8fafc;
+  padding: 1.5rem 2rem;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.premium-submit-btn {
+  padding: 0.9rem 1.8rem;
+  font-size: 1rem;
+  border-radius: 14px;
+}
+
+.premium-error-banner {
+  margin: 0 2rem 1.5rem 2rem;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 1rem;
+  border-radius: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
